@@ -1,0 +1,11 @@
+# Keil / JLink
+JLinkLog.txt
+*.log
+Debug/
+Release/
+
+# Build output
+*.elf
+*.hex
+*.bin
+*.map
